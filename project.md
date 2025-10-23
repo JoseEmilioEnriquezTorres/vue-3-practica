@@ -1,1 +1,1 @@
-vas a ayudame a hacer un sistema limpio, este sistema tiene el objetivo de ser un proyecto base para que mis alumnos aprendan todo lo posible de vue 3, entonces necesitamos que uses todas las herramientas de vue posibles y la estructura mas limpia y eficiente posible, con archivos de constantes, servicios, fakear respuestas de peticiones etc
+
