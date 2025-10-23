@@ -1,0 +1,59 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Ash",
+      "apellido": "Ketchum",
+      "email": "ash@centro-pokemon.com",
+      "password": "pikachu123",
+      "rol": "admin",
+      "activo": true,
+      "fechaRegistro": "2024-01-15",
+      "ultimoAcceso": "2024-11-20"
+    },
+    {
+      "id": 2,
+      "nombre": "Misty",
+      "apellido": "Williams",
+      "email": "misty@centro-pokemon.com",
+      "password": "starmie456",
+      "rol": "entrenador",
+      "activo": true,
+      "fechaRegistro": "2024-02-10",
+      "ultimoAcceso": "2024-11-19"
+    },
+    {
+      "id": 3,
+      "nombre": "Brock",
+      "apellido": "Harrison",
+      "email": "brock@centro-pokemon.com",
+      "password": "onix789",
+      "rol": "entrenador",
+      "activo": true,
+      "fechaRegistro": "2024-03-05",
+      "ultimoAcceso": "2024-11-18"
+    },
+    {
+      "id": 4,
+      "nombre": "Gary",
+      "apellido": "Oak",
+      "email": "gary@centro-pokemon.com",
+      "password": "blastoise101",
+      "rol": "entrenador",
+      "activo": true,
+      "fechaRegistro": "2024-01-20",
+      "ultimoAcceso": "2024-11-20"
+    },
+    {
+      "id": 5,
+      "nombre": "Serena",
+      "apellido": "Yvonne",
+      "email": "serena@centro-pokemon.com",
+      "password": "braixen202",
+      "rol": "entrenador",
+      "activo": true,
+      "fechaRegistro": "2024-04-12",
+      "ultimoAcceso": "2024-11-17"
+    }
+  ]
+}
